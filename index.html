@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevNave | Soluções em Programação</title>
+  <meta name="description"
+    content="DevNave: Desenvolvimento de sites, landing pages, aplicativos móveis com Flutter e APIs sob medida em Python." />
+  <meta property="og:title" content="DevNave | Soluções em Programação" />
+  <meta property="og:description" content="Tire sua ideia do papel com sites rápidos, apps e sistemas sob medida." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="DevNave" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="stars"></canvas>
+
+  <header class="navbar">
+    <a href="#inicio" class="logo">Dev<span>Nave</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-controls="navLinks"
+      aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Como Funciona</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato" class="btn-nav">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <h1>Decole seu projeto com a <span>DevNave</span></h1>
+        <p>
+          Desenvolvimento de sites, aplicativos móveis e APIs sob medida para tirar
+          suas ideias do papel com código limpo e focado em resultado.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" class="btn-primary">Ver Projetos</a>
+          <a href="#contato" class="btn-secondary">Falar Comigo</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <!-- Nave espacial em SVG -->
+        <svg class="spaceship" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="shipBody" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e2e8f0" />
+              <stop offset="100%" stop-color="#64748b" />
+            </linearGradient>
+            <linearGradient id="flame" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <!-- Chama do propulsor -->
+          <path class="flame" d="M82 140 L100 185 L118 140 Z" fill="url(#flame)" />
+          <!-- Asas -->
+          <path d="M68 115 L38 142 L72 135 Z" fill="#0ea5e9" />
+          <path d="M132 115 L162 142 L128 135 Z" fill="#0ea5e9" />
+          <!-- Corpo -->
+          <path d="M100 20 C128 60 132 105 126 140 L74 140 C68 105 72 60 100 20 Z" fill="url(#shipBody)" />
+          <!-- Janela -->
+          <circle cx="100" cy="78" r="16" fill="#0f172a" stroke="#38bdf8" stroke-width="4" />
+          <circle cx="95" cy="73" r="4" fill="#bae6fd" opacity="0.8" />
+          <!-- Base -->
+          <rect x="80" y="135" width="40" height="8" rx="4" fill="#334155" />
+        </svg>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <h2>Serviços</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Web & Front-end</h3>
+          <p>Páginas institucionais, landing pages e interfaces rápidas e responsivas com HTML, CSS e JavaScript.</p>
+        </div>
+        <div class="card">
+          <h3>Aplicativos Mobile</h3>
+          <p>Apps multiplataforma modernos e performáticos desenvolvidos com Dart e Flutter.</p>
+        </div>
+        <div class="card">
+          <h3>Back-end & APIs</h3>
+          <p>APIs REST, sistemas web, painéis administrativos e integração com banco de dados usando Python, Flask,
+            Django ou Dart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="section">
+      <h2>Como Funciona</h2>
+      <p class="section-subtitle">Do primeiro contato até o seu projeto no ar, sem complicação.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="project-badge">01</div>
+          <h3>Conversa Inicial</h3>
+          <p>Você me conta a sua ideia ou problema, definimos o escopo, o prazo e um orçamento justo.</p>
+        </div>
+        <div class="card">
+          <div class="project-badge">02</div>
+          <h3>Desenvolvimento</h3>
+          <p>Crio o projeto com código limpo e você acompanha o progresso com prévias reais.</p>
+        </div>
+        <div class="card">
+          <div class="project-badge">03</div>
+          <h3>Entrega & Suporte</h3>
+          <p>Colocamos tudo no ar, realizamos os ajustes finais e você sai com o projeto pronto para rodar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="section">
+      <h2>Tecnologias</h2>
+      <div class="tech-list">
+        <span class="tech-tag">Dart</span>
+        <span class="tech-tag">Flutter</span>
+        <span class="tech-tag">HTML</span>
+        <span class="tech-tag">CSS</span>
+        <span class="tech-tag">JavaScript</span>
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">Flask</span>
+        <span class="tech-tag">Django</span>
+      </div>
+    </section>
+
+    <section id="projetos" class="section">
+      <h2>Projetos em Destaque</h2>
+      <div class="grid-2">
+        <article class="card project-card">
+          <div class="project-badge">Em desenvolvimento</div>
+          <h3>Sistema de Gestão de Fazenda</h3>
+          <p>
+            Aplicação voltada para o controle completo de fazendas: gerenciamento de animais,
+            plantas, processos diários e estoque. Conta com API no ar e banco de dados
+            configurado para testes reais.
+          </p>
+          <div class="tech-list small">
+            <span class="tech-tag">Flutter</span>
+            <span class="tech-tag">Dart</span>
+            <span class="tech-tag">API</span>
+            <span class="tech-tag">Banco de Dados</span>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <div class="project-badge future">Em breve</div>
+          <h3>IA para Reconhecimento e Pesagem de Gado</h3>
+          <p>
+            Projeto em fase de planejamento que utiliza visão
+            computacional para identificar categorias de gado
+            (vaca, boi e bezerro) e estimar o peso dos animais
+            através de imagens.
+          </p>
+          <div class="tech-list small">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">IA</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <h2>Contato</h2>
+      <p class="section-subtitle">Responda rapidinho para eu entender sua ideia e a gente conversar melhor.</p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Como posso te chamar?" required />
+        </div>
+
+        <div class="form-group">
+          <label for="perfil">Me conta, esse projeto é para sua empresa ou uma ideia pessoal?</label>
+          <input type="text" id="perfil" name="perfil" placeholder="Ex: Minha empresa, startup ou ideia pessoal"
+            required />
+        </div>
+
+        <div class="form-group">
+          <label for="formato">Você já imagina se o caminho ideal é um site, um aplicativo ou uma automação?</label>
+          <input type="text" id="formato" name="formato" placeholder="Ex: Site, aplicativo mobile, automação..."
+            required />
+        </div>
+
+        <div class="form-group">
+          <label for="objetivo">Qual o principal resultado que você quer alcançar com ele?</label>
+          <textarea id="objetivo" name="objetivo" rows="4" placeholder="Conte um pouco sobre o que você imagina..."
+            required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Enviar e trocar uma ideia</button>
+        <p class="form-note">O WhatsApp será aberto com os dados informados para você revisar antes de enviar.</p>
+        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="https://wa.me/5569993663808" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p>&copy; <span id="year"></span> DevNave. Todos os direitos reservados.</p>
+  </footer>
+
+  <a href="https://wa.me/5569993663808?text=Ol%C3%A1!%20Vi%20o%20site%20da%20DevNave%20e%20queria%20trocar%20uma%20ideia."
+    class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
